@@ -11,6 +11,7 @@
   "client_consultation_confirm_booking_subject": "Κράτηση για συνεδρία",
   "client_consultation_confirm_booking_title": "Επιβεβαίωση κράτησης για συνεδρία",
   "client_consultation_confirm_booking_text": "Η κράτηση της συνεδρίας σας ολοκληρώθηκε με επιτυχία στις {1}.",
+  "client_consultation_confirm_booking_wait_policy": "Ο ειδικός θα σας περιμένει για 15 λεπτά. Εάν δεν μπορείτε να συμμετάσχετε, ακυρώστε το ραντεβού σας εκ των προτέρων.",
   "client_consultation_confirm_reschedule_subject": "Επαναπρογραμματισμός συνεδρίας",
   "client_consultation_confirm_reschedule_title": "Επιβεβαίωση επαναπρογραμματισμού συνεδρίας",
   "client_consultation_confirm_reschedule_text": "Ο επαναπρογραμματισμός της συνεδρίας σας έχει ολοκληρωθεί με επιτυχία.",

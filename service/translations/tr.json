@@ -9,5 +9,6 @@
   "consultation_problem_report_view": "Tam bildirimi görüntüle",
   "consultation_problem_report_rights": "Tüm hakları saklıdır.",
   "consultation_problem_report_reason": "Bu e-postayı uSupport ülke yöneticisi olduğunuz için alıyorsunuz.",
-  "email_cta_fallback": "Düğme çalışmazsa aşağıdaki bağlantıyı açabilirsiniz."
+  "email_cta_fallback": "Düğme çalışmazsa aşağıdaki bağlantıyı açabilirsiniz.",
+  "client_consultation_confirm_booking_wait_policy": "Uzman sizi 15 dakika bekleyecektir. Katılamayacaksanız lütfen randevunuzu önceden iptal edin."
 }

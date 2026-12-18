@@ -11,6 +11,7 @@
   "client_consultation_confirm_booking_subject": "Խորհրդատվության պատվեր",
   "client_consultation_confirm_booking_title": "Խորհրդատվության պատվերի հաստատում",
   "client_consultation_confirm_booking_text": "Դուք բարեհաջող պատվիրել եք խորհրդատվություն {1}-ին։",
+  "client_consultation_confirm_booking_wait_policy": "Մասնագետը կսպասի Ձեզ 15 րոպե։ Եթե չեք կարող միանալ, խնդրում ենք նախապես չեղարկել Ձեր ժամադրությունը։",
   "client_consultation_confirm_reschedule_subject": "Խորհրդատվության վերապլանավորում",
   "client_consultation_confirm_reschedule_title": "Խորհրդատվության վերապլանավորման հաստատում",
   "client_consultation_confirm_reschedule_text": "Դուք բարեհաջող վերապլանավորել եք ձեր խորհրդատվությունը։",

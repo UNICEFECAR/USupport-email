@@ -117,12 +117,17 @@ export const sendConsultationConfirmBookingEmail = async ({
   const subject = t("client_consultation_confirm_booking_subject", language);
   const title = t("client_consultation_confirm_booking_title", language);
   const platformLink = `${getPlatformUrl(countryLabel)}/client/${language}`;
+  const bookingText = t("client_consultation_confirm_booking_text", language, [
+    formattedDatetimeWithTimezone,
+  ]);
+  const waitPolicyText =
+    country?.toUpperCase() === "AM"
+      ? ` ${t("client_consultation_confirm_booking_wait_policy", language)}`
+      : "";
   const text = buildRedirectCta({
     url: platformLink,
     language,
-    before: t("client_consultation_confirm_booking_text", language, [
-      formattedDatetimeWithTimezone,
-    ]),
+    before: `${bookingText}${waitPolicyText}`,
     buttonLabelKey: "email_cta_view_consultation",
   });
 

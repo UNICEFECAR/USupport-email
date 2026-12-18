@@ -9,5 +9,6 @@
   "consultation_problem_report_view": "عرض البلاغ الكامل",
   "consultation_problem_report_rights": "جميع الحقوق محفوظة.",
   "consultation_problem_report_reason": "تتلقى هذا البريد لأنك مسؤول بلد في uSupport.",
-  "email_cta_fallback": "إذا لم يعمل الزر، يمكنك فتح الرابط التالي."
+  "email_cta_fallback": "إذا لم يعمل الزر، يمكنك فتح الرابط التالي.",
+  "client_consultation_confirm_booking_wait_policy": "سينتظرك الأخصائي لمدة 15 دقيقة. إذا لم تتمكن من الانضمام، يرجى إلغاء موعدك مسبقًا."
 }
