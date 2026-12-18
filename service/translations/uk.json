@@ -11,6 +11,7 @@
   "client_consultation_confirm_booking_subject": "Резервація консультації",
   "client_consultation_confirm_booking_title": "Підтвердження резервації консультації",
   "client_consultation_confirm_booking_text": "Ти записався/лася на консультацію на {1}.",
+  "client_consultation_confirm_booking_wait_policy": "Спеціаліст чекатиме на вас 15 хвилин. Якщо ви не зможете приєднатися, будь ласка, скасуйте запис заздалегідь.",
   "client_consultation_confirm_reschedule_subject": "Перенесення консультації",
   "client_consultation_confirm_reschedule_title": "Підтвердження перенесення консультації",
   "client_consultation_confirm_reschedule_text": "Ти переніс/есла консультацію.",

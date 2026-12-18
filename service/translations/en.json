@@ -11,6 +11,7 @@
   "client_consultation_confirm_booking_subject": "Consultation booking",
   "client_consultation_confirm_booking_title": "Confirmation of consultation booking",
   "client_consultation_confirm_booking_text": "You have successfully booked a consultation on {1}.",
+  "client_consultation_confirm_booking_wait_policy": "The specialist will wait for you for 15 minutes. If you are unable to join, please cancel your appointment in advance.",
   "client_consultation_confirm_reschedule_subject": "Consultation reschedule",
   "client_consultation_confirm_reschedule_title": "Confirmation of consultation reschedule",
   "client_consultation_confirm_reschedule_text": "You have successfully rescheduled your consultation.",

@@ -11,6 +11,7 @@
   "client_consultation_confirm_booking_subject": "Rezerwacja konsultacji",
   "client_consultation_confirm_booking_title": "Potwierdzenie rezerwacji konsultacji",
   "client_consultation_confirm_booking_text": "Pomyślnie zarezerwowałeś konsultację na {1}.",
+  "client_consultation_confirm_booking_wait_policy": "Specjalista będzie czekać na Ciebie 15 minut. Jeśli nie możesz dołączyć, anuluj wizytę z wyprzedzeniem.",
   "client_consultation_confirm_reschedule_subject": "Zmiana terminu konsultacji",
   "client_consultation_confirm_reschedule_title": "Potwierdzenie zmiany terminu konsultacji",
   "client_consultation_confirm_reschedule_text": "Pomyślnie przełożyłeś konsultację.",

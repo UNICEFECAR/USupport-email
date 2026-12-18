@@ -11,6 +11,7 @@
   "client_consultation_confirm_booking_subject": "Консультацияға жазылу",
   "client_consultation_confirm_booking_title": "Консультацияға жазылуды растау",
   "client_consultation_confirm_booking_text": "Сіз {1} консультацияға сәтті жазылдыңыз.",
+  "client_consultation_confirm_booking_wait_policy": "Маман сізді 15 минут күтеді. Егер қосыла алмасаңыз, кездесуіңізді алдын ала болдырмаңыз.",
   "client_consultation_confirm_reschedule_subject": "Консультацияны басқа уақытқа ауыстыру",
   "client_consultation_confirm_reschedule_title": "Консультацияны басқа уақытқа ауыстыруды растау",
   "client_consultation_confirm_reschedule_text": "Сіз консультацияны басқа уақытқа сәтті ауыстырдыңыз.",

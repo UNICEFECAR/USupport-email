@@ -11,6 +11,7 @@
   "client_consultation_confirm_booking_subject": "Programare consultație",
   "client_consultation_confirm_booking_title": "Confirmarea programării consultației",
   "client_consultation_confirm_booking_text": "Ați programat o consultație pe {1}.",
+  "client_consultation_confirm_booking_wait_policy": "Specialistul vă va aștepta 15 minute. Dacă nu vă puteți alătura, vă rugăm să anulați programarea din timp.",
   "client_consultation_confirm_reschedule_subject": "Consultație reprogramată",
   "client_consultation_confirm_reschedule_title": "Confirmarea reprogramării consultației",
   "client_consultation_confirm_reschedule_text": "Consultația dvs. a fost reprogramată.",
